@@ -1,0 +1,31 @@
+{
+  "name": "frame",
+  "version": "3.0.0",
+  "description": "Frame (1928OS): studio workspace for 1928 Creative Studio. Team chat, projects, attendance and more.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node scripts/seed.js",
+    "seed:demo": "node scripts/seed.js --demo",
+    "integrity:baseline": "node scripts/integrity-baseline.js",
+    "test:security": "node tests/security-test.mjs"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "express": "^4.22.3",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "nodemailer": "^10.6.2",
+    "qrcode": "^1.5.4",
+    "ws": "^8.23.1",
+    "zod": "^4.6.7"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "overrides": {
+    "uuid": "^11.1.1",
+    "glob": "^14.0.7"
+  }
+}
